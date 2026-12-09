@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natoma's Magic Fingers — Beauty • Hair • Artistry</title>
+    
+    <!-- Polices Google Fonts : Calligraphie élégante & Sans-serif raffinée -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuration Tailwind personnalisée -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        choco: {
+                            950: '#160C08',
+                            900: '#1F110B',
+                            800: '#2A1810',
+                            700: '#3D2419',
+                            600: '#543324',
+                        },
+                        gold: {
+                            100: '#F9F1D8',
+                            200: '#F0DFAA',
+                            300: '#E5C875',
+                            400: '#D4AF37',
+                            500: '#C59B27',
+                            600: '#A17C1B',
+                        },
+                        cream: {
+                            50: '#FDFBF7',
+                            100: '#FAF6F0',
+                            200: '#F3ECE1',
+                            300: '#E6DAC8',
+                        }
+                    },
+                    fontFamily: {
+                        script: ['"Great Vibes"', 'cursive'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'gold-glow': '0 10px 30px -5px rgba(212, 175, 55, 0.25)',
+                        'card-luxury': '0 20px 40px -15px rgba(31, 17, 11, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Styles complémentaires pour les animations et textures -->
+    <style>
+        /* Dégradé doré métallique */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #F0DFAA 0%, #D4AF37 50%, #A17C1B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #E5C875 0%, #D4AF37 50%, #B38B22 100%);
+        }
+
+        .bg-gold-gradient:hover {
+            background: linear-gradient(135deg, #F0DFAA 0%, #DFBC46 50%, #C59B27 100%);
+        }
+
+        /* Motif subtil de fond inspiré du papier texturé de la carte */
+        .bg-luxury-pattern {
+            background-color: #1F110B;
+            background-image: radial-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        /* Animation douce au défilement */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Personnalisation scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1F110B;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #543324;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+    </style>
+</head>
+<body class="bg-cream-100 text-choco-900 font-sans antialiased selection:bg-gold-400 selection:text-choco-950 overflow-x-hidden">
+
+    <!-- ===================================================================== -->
+    <!-- CONFIGURATION RAPIDE DES LIENS (Modifiez votre numéro/compte ici)     -->
+    <!-- ===================================================================== -->
+    <script>
+        const SALON_CONFIG = {
+            name: "Natoma's Magic Fingers",
+            // Remplacez par le vrai numéro WhatsApp au format international sans '+' (ex: 221770000000 ou 33600000000)
+            whatsappNumber: "221770000000", 
+            whatsappDefaultMessage: "Bonjour Natoma's Magic Fingers ✨, je souhaiterais avoir des renseignements ou prendre rendez-vous.",
+            // Remplacez par le lien exact du profil TikTok
+            tiktokUrl: "https://www.tiktok.com/@natomasmagicfingers",
+            tiktokHandle: "@natomasmagicfingers"
+        };
+    </script>
+
+    <!-- ===================================================================== -->
+    <!-- 1. EN-TÊTE (NAVBAR) FIXE & ÉLÉGANT                                    -->
+    <!-- ===================================================================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-choco-950/90 backdrop-blur-md border-b border-gold-400/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo SVG inspiré de la carte de visite -->
+                <a href="#accueil" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-11 h-11 rounded-full bg-choco-800 border border-gold-400/50 flex items-center justify-center shadow-gold-glow group-hover:scale-105 transition-transform">
+                        <!-- Silhouette féminine couronnée dorée -->
+                        <svg class="w-7 h-7 text-gold-400" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Couronne -->
+                            <path d="M22 16L25 10L30 14L34 8L38 14L43 10L45 16H22Z" fill="currentColor"/>
+                            <circle cx="25" cy="9" r="1.2" fill="currentColor"/>
+                            <circle cx="34" cy="7" r="1.4" fill="currentColor"/>
+                            <circle cx="43" cy="9" r="1.2" fill="currentColor"/>
+                            <!-- Profil visage & chevelure fluide -->
+                            <path d="M24 20C20 22 18 26 19 30C20 33 23 34 24 37C24 40 22 43 24 46C27 49 34 48 39 45C44 42 47 36 46 29C45 23 39 18 32 18C28 18 26 19 24 20Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                            <path d="M32 19C38 20 43 25 42 32C41 38 35 42 29 44C34 45 41 44 45 39" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M26 49C31 53 41 53 45 48C48 44 45 40 40 41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-script text-2xl sm:text-3xl text-gold-gradient leading-none">Natoma's</span>
+                        <span class="text-[9px] sm:text-[10px] tracking-[0.25em] text-cream-200 uppercase font-medium mt-0.5">Magic Fingers</span>
+                    </div>
+                </a>
+
+                <!-- Navigation Desktop -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-cream-100/90">
+                    <a href="#accueil" class="hover:text-gold-400 transition-colors py-2">Accueil</a>
+                    <a href="#services" class="hover:text-gold-400 transition-colors py-2">Nos Prestations</a>
+                    <a href="#galerie" class="hover:text-gold-400 transition-colors py-2">Galerie</a>
+                    <a href="#rendez-vous" class="hover:text-gold-400 transition-colors py-2">Rendez-vous</a>
+                </nav>
+
+                <!-- Boutons d'action rapides (WhatsApp & TikTok) -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Bouton WhatsApp -->
+                    <a href="#" data-whatsapp-link class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#25D366]/15 hover:bg-[#25D366] text-[#25D366] hover:text-white border border-[#25D366]/40 transition-all duration-300 text-xs sm:text-sm font-semibold">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        <span class="hidden sm:inline">WhatsApp</span>
+                    </a>
+
+                    <!-- Bouton TikTok -->
+                    <a href="#" data-tiktok-link target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gold-400/15 hover:bg-gold-400 text-gold-300 hover:text-choco-950 border border-gold-400/40 transition-all duration-300 text-xs sm:text-sm font-semibold">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                        <span class="hidden sm:inline">TikTok</span>
+                    </a>
+
+                    <!-- Bouton Menu Mobile -->
+                    <button id="mobile-menu-btn" aria-label="Menu" class="md:hidden p-2 rounded-lg text-cream-100 hover:text-gold-400 hover:bg-choco-800 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Déroulant -->
+        <div id="mobile-menu" class="hidden md:hidden bg-choco-900 border-b border-gold-400/20 px-4 pt-2 pb-5 space-y-2">
+            <a href="#accueil" class="mobile-link block px-3 py-2.5 rounded-lg text-cream-100 hover:bg-choco-800 hover:text-gold-400 font-medium">Accueil</a>
+            <a href="#services" class="mobile-link block px-3 py-2.5 rounded-lg text-cream-100 hover:bg-choco-800 hover:text-gold-400 font-medium">Nos Prestations</a>
+            <a href="#galerie" class="mobile-link block px-3 py-2.5 rounded-lg text-cream-100 hover:bg-choco-800 hover:text-gold-400 font-medium">Galerie</a>
+            <a href="#rendez-vous" class="mobile-link block px-3 py-2.5 rounded-lg text-gold-400 bg-choco-800/60 font-semibold">Prendre Rendez-vous</a>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 2. SECTION HÉRO (HERO SECTION)                                        -->
+    <!-- ===================================================================== -->
+    <section id="accueil" class="relative min-h-screen flex items-center pt-24 pb-16 bg-luxury-pattern overflow-hidden">
+        <!-- Halo lumineux doré subtil en arrière-plan -->
+        <div class="absolute top-1/4 -left-20 w-96 h-96 bg-gold-400/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 -right-20 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Colonne Texte & CTA -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <!-- Emblème couronné doré -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-choco-800/90 border border-gold-400/30 text-gold-300 text-xs tracking-[0.2em] uppercase">
+                        <span>✦</span>
+                        <span>Salon d'Excellence & Mise en Beauté</span>
+                        <span>✦</span>
+                    </div>
+
+                    <!-- Identité typographique exacte de la carte -->
+                    <div class="space-y-2">
+                        <h1 class="font-script text-6xl sm:text-7xl lg:text-8xl text-gold-gradient drop-shadow-sm py-1">
+                            Natoma's
+                        </h1>
+                        <div class="flex items-center justify-center lg:justify-start gap-4">
+                            <span class="h-[1px] w-8 sm:w-14 bg-gold-400/60"></span>
+                            <p class="text-sm sm:text-lg tracking-[0.35em] text-cream-100 font-semibold uppercase">
+                                MAGIC FINGERS
+                            </p>
+                            <span class="h-[1px] w-8 sm:w-14 bg-gold-400/60"></span>
+                        </div>
+                        <p class="font-serif italic text-xl sm:text-2xl text-gold-300 tracking-wide pt-1">
+                            Beauty &bull; Hair &bull; Artistry
+                        </p>
+                    </div>
+
+                    <p class="text-cream-200/85 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Sublimez votre beauté naturelle grâce au savoir-faire artisanal de nos doigts de fée. Du maquillage professionnel haute précision aux coiffures protectrices, locks et extensions de cils, chaque prestation est une œuvre sur-mesure.
+                    </p>
+
+                    <!-- Boutons d'action principaux -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+                        <a href="#rendez-vous" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gold-gradient text-choco-950 font-bold text-sm sm:text-base tracking-wide shadow-gold-glow hover:scale-[1.02] transition-all flex items-center justify-center gap-2">
+                            <span>Prendre Rendez-vous</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        </a>
+
+                        <div class="flex items-center gap-3 w-full sm:w-auto justify-center">
+                            <!-- Bouton WhatsApp Hero -->
+                            <a href="#" data-whatsapp-link class="flex-1 sm:flex-initial px-6 py-4 rounded-full bg-choco-800 hover:bg-[#25D366] text-cream-100 hover:text-white border border-gold-400/30 hover:border-[#25D366] font-semibold text-sm transition-all flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                <span>WhatsApp</span>
+                            </a>
+
+                            <!-- Bouton TikTok Hero -->
+                            <a href="#" data-tiktok-link target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial px-6 py-4 rounded-full bg-choco-800 hover:bg-black text-cream-100 hover:text-gold-400 border border-gold-400/30 font-semibold text-sm transition-all flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                                <span>TikTok</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Liste rapide des 5 spécialités de l'affiche -->
+                    <div class="pt-6 border-t border-gold-400/15 flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-cream-200/80">
+                        <span class="flex items-center gap-1.5"><span class="text-gold-400">✿</span> Maquillage professionnel</span>
+                        <span class="flex items-center gap-1.5"><span class="text-gold-400">✿</span> Locks &amp; microlocks</span>
+                        <span class="flex items-center gap-1.5"><span class="text-gold-400">✿</span> Tresses avec mèches</span>
+                        <span class="flex items-center gap-1.5"><span class="text-gold-400">✿</span> Extensions de cils</span>
+                        <span class="flex items-center gap-1.5"><span class="text-gold-400">✿</span> Coiffure &amp; beauté</span>
+                    </div>
+                </div>
+
+                <!-- Colonne Visuel Signature -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Cadre décoratif doré décalé -->
+                        <div class="absolute -inset-3 rounded-3xl border border-gold-400/40 rotate-3 pointer-events-none"></div>
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-gold-400/30 aspect-[4/5] bg-choco-800">
+                            <img 
+                                src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=900&q=80" 
+                                alt="Mise en beauté glamour Natoma's Magic Fingers"
+                                onerror="this.src='https://placehold.co/800x1000/2A1810/D4AF37?text=Natoma%27s+Magic+Fingers'"
+                                class="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-700"
+                            >
+                            <!-- Dégradé bas + badge carte de visite -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-choco-950 via-choco-950/20 to-transparent"></div>
+                            <div class="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-choco-900/90 backdrop-blur-md border border-gold-400/30 flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-gold-gradient flex items-center justify-center text-choco-950 shrink-0">
+                                    <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none">
+                                        <path d="M22 16L25 10L30 14L34 8L38 14L43 10L45 16H22Z" fill="currentColor"/>
+                                        <path d="M24 20C20 22 18 26 19 30C20 33 23 34 24 37C24 40 22 43 24 46C27 49 34 48 39 45C44 42 47 36 46 29C45 23 39 18 32 18C28 18 26 19 24 20Z" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg font-semibold text-gold-300">L'Art de vous Sublimer</p>
+                                    <p class="text-xs text-cream-200/80">Sur rendez-vous &bull; Accueil VIP &amp; Conseils personnalisés</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. SECTION PRESTATIONS & IMAGES ANNONCÉES DANS L'AFFICHE              -->
+    <!-- ===================================================================== -->
+    <section id="services" class="py-20 sm:py-28 bg-cream-100 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- En-tête de section -->
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-xs font-bold tracking-[0.25em] text-gold-600 uppercase">Nos Savoir-Faire</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold text-choco-900 mt-2">
+                    Les Prestations <span class="font-script text-5xl sm:text-6xl text-gold-600 font-normal">Signature</span>
+                </h2>
+                <div class="flex items-center justify-center gap-3 my-4">
+                    <span class="h-[1px] w-12 bg-gold-400"></span>
+                    <span class="text-gold-500 text-lg">❖</span>
+                    <span class="h-[1px] w-12 bg-gold-400"></span>
+                </div>
+                <p class="text-choco-700/85 text-base sm:text-lg">
+                    Découvrez nos cinq univers beauté et coiffure annoncés sur notre carte, réalisés avec des produits haut de gamme et une précision minutieuse.
+                </p>
+            </div>
+
+            <!-- Grille des 5 Prestations de l'affiche -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- PRESTATION 1 : Maquillage professionnel -->
+                <article class="reveal group bg-white rounded-3xl overflow-hidden shadow-card-luxury border border-cream-300/70 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300">
+                    <div>
+                        <div class="relative h-64 overflow-hidden bg-choco-800">
+                            <img 
+                                src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" 
+                                alt="Maquillage professionnel"
+                                onerror="this.src='https://placehold.co/800x600/2A1810/D4AF37?text=Maquillage+Professionnel'"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-choco-950/70 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-choco-950/80 backdrop-blur-sm text-gold-300 text-xs font-medium border border-gold-400/30">
+                                01 &bull; Beauty Artistry
+                            </span>
+                            <span class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-cream-100/95 text-choco-900 text-xs font-semibold">
+                                ⏱ 1h – 1h30
+                            </span>
+                        </div>
+                        <div class="p-7">
+                            <div class="flex items-center gap-2 text-gold-600 mb-2">
+                                <!-- Icône lotus de la carte -->
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-2.5 3.5-3.5 6.5-3.5 9.5 0 2.5 1.5 4.5 3.5 5.5 2-1 3.5-3 3.5-5.5 0-3-1-6-3.5-9.5z"/><path d="M8.5 12.5C6 10.5 3.5 10 2 10.5c.5 3 2.5 5.5 6.5 6.5"/><path d="M15.5 12.5c2.5-2 5-2.5 6.5-2-.5 3-2.5 5.5-6.5 6.5"/></svg>
+                                <span class="text-xs font-bold uppercase tracking-wider">Mise en lumière</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-choco-900 mb-3">Maquillage professionnel</h3>
+                            <p class="text-choco-700/80 text-sm leading-relaxed">
+                                Teint lumineux et zéro défaut, regard travaillé et tenue longue durée. Idéal pour vos mariages, soirées de gala, shootings photo ou événements spéciaux.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-7 pb-7">
+                        <button onclick="selectServiceAndScroll('Maquillage professionnel')" class="w-full py-3.5 px-5 rounded-xl bg-choco-900 hover:bg-gold-gradient text-gold-300 hover:text-choco-950 font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Réserver ce soin</span>
+                            <span>→</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- PRESTATION 2 : Locks & microlocks -->
+                <article class="reveal group bg-white rounded-3xl overflow-hidden shadow-card-luxury border border-cream-300/70 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300">
+                    <div>
+                        <div class="relative h-64 overflow-hidden bg-choco-800">
+                            <img 
+                                src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=800&q=80" 
+                                alt="Locks et microlocks"
+                                onerror="this.src='https://placehold.co/800x600/2A1810/D4AF37?text=Locks+%26+Microlocks'"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-choco-950/70 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-choco-950/80 backdrop-blur-sm text-gold-300 text-xs font-medium border border-gold-400/30">
+                                02 &bull; Expertise Capillaire
+                            </span>
+                            <span class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-cream-100/95 text-choco-900 text-xs font-semibold">
+                                ⏱ 2h – 5h
+                            </span>
+                        </div>
+                        <div class="p-7">
+                            <div class="flex items-center gap-2 text-gold-600 mb-2">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-2.5 3.5-3.5 6.5-3.5 9.5 0 2.5 1.5 4.5 3.5 5.5 2-1 3.5-3 3.5-5.5 0-3-1-6-3.5-9.5z"/><path d="M8.5 12.5C6 10.5 3.5 10 2 10.5c.5 3 2.5 5.5 6.5 6.5"/><path d="M15.5 12.5c2.5-2 5-2.5 6.5-2-.5 3-2.5 5.5-6.5 6.5"/></svg>
+                                <span class="text-xs font-bold uppercase tracking-wider">Précision &amp; Soin</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-choco-900 mb-3">Locks &amp; microlocks</h3>
+                            <p class="text-choco-700/80 text-sm leading-relaxed">
+                                Départ de locks, création de microlocks au crochet ou interlocking, reprise des racines, hydratation profonde et coiffures artistiques sur locks.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-7 pb-7">
+                        <button onclick="selectServiceAndScroll('Locks & microlocks')" class="w-full py-3.5 px-5 rounded-xl bg-choco-900 hover:bg-gold-gradient text-gold-300 hover:text-choco-950 font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Réserver ce soin</span>
+                            <span>→</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- PRESTATION 3 : Tresses avec mèches -->
+                <article class="reveal group bg-white rounded-3xl overflow-hidden shadow-card-luxury border border-cream-300/70 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300">
+                    <div>
+                        <div class="relative h-64 overflow-hidden bg-choco-800">
+                            <img 
+                                src="https://images.unsplash.com/photo-1605980776566-0486c3ac7617?auto=format&fit=crop&w=800&q=80" 
+                                alt="Tresses avec mèches"
+                                onerror="this.src='https://placehold.co/800x600/2A1810/D4AF37?text=Tresses+avec+M%C3%A8ches'"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-choco-950/70 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-choco-950/80 backdrop-blur-sm text-gold-300 text-xs font-medium border border-gold-400/30">
+                                03 &bull; Coiffure Protectrice
+                            </span>
+                            <span class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-cream-100/95 text-choco-900 text-xs font-semibold">
+                                ⏱ 3h – 6h
+                            </span>
+                        </div>
+                        <div class="p-7">
+                            <div class="flex items-center gap-2 text-gold-600 mb-2">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-2.5 3.5-3.5 6.5-3.5 9.5 0 2.5 1.5 4.5 3.5 5.5 2-1 3.5-3 3.5-5.5 0-3-1-6-3.5-9.5z"/><path d="M8.5 12.5C6 10.5 3.5 10 2 10.5c.5 3 2.5 5.5 6.5 6.5"/><path d="M15.5 12.5c2.5-2 5-2.5 6.5-2-.5 3-2.5 5.5-6.5 6.5"/></svg>
+                                <span class="text-xs font-bold uppercase tracking-wider">Style &amp; Légèreté</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-choco-900 mb-3">Tresses avec mèches</h3>
+                            <p class="text-choco-700/80 text-sm leading-relaxed">
+                                Knotless braids, box braids, boho braids, vanilles ou nattes collées travaillées avec délicatesse pour un rendu fluide, sans tension et ultra-élégant.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-7 pb-7">
+                        <button onclick="selectServiceAndScroll('Tresses avec mèches')" class="w-full py-3.5 px-5 rounded-xl bg-choco-900 hover:bg-gold-gradient text-gold-300 hover:text-choco-950 font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Réserver ce soin</span>
+                            <span>→</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- PRESTATION 4 : Extensions de cils -->
+                <article class="reveal group bg-white rounded-3xl overflow-hidden shadow-card-luxury border border-cream-300/70 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300 lg:col-span-1">
+                    <div>
+                        <div class="relative h-64 overflow-hidden bg-choco-800">
+                            <img 
+                                src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=800&q=80" 
+                                alt="Extensions de cils"
+                                onerror="this.src='https://placehold.co/800x600/2A1810/D4AF37?text=Extensions+de+Cils'"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-choco-950/70 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-choco-950/80 backdrop-blur-sm text-gold-300 text-xs font-medium border border-gold-400/30">
+                                04 &bull; Regard Captivant
+                            </span>
+                            <span class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-cream-100/95 text-choco-900 text-xs font-semibold">
+                                ⏱ 1h30 – 2h
+                            </span>
+                        </div>
+                        <div class="p-7">
+                            <div class="flex items-center gap-2 text-gold-600 mb-2">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-2.5 3.5-3.5 6.5-3.5 9.5 0 2.5 1.5 4.5 3.5 5.5 2-1 3.5-3 3.5-5.5 0-3-1-6-3.5-9.5z"/><path d="M8.5 12.5C6 10.5 3.5 10 2 10.5c.5 3 2.5 5.5 6.5 6.5"/><path d="M15.5 12.5c2.5-2 5-2.5 6.5-2-.5 3-2.5 5.5-6.5 6.5"/></svg>
+                                <span class="text-xs font-bold uppercase tracking-wider">Intensité sur-mesure</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-choco-900 mb-3">Extensions de cils</h3>
+                            <p class="text-choco-700/80 text-sm leading-relaxed">
+                                Pose cil à cil naturelle, pose mixte ou volume russe intense. Des fibres légères et soyeuses pour magnifier votre regard dès le réveil.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-7 pb-7">
+                        <button onclick="selectServiceAndScroll('Extensions de cils')" class="w-full py-3.5 px-5 rounded-xl bg-choco-900 hover:bg-gold-gradient text-gold-300 hover:text-choco-950 font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Réserver ce soin</span>
+                            <span>→</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- PRESTATION 5 : Coiffure & beauté -->
+                <article class="reveal group bg-white rounded-3xl overflow-hidden shadow-card-luxury border border-cream-300/70 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300 md:col-span-2 lg:col-span-2">
+                    <div class="grid md:grid-cols-2 h-full">
+                        <div class="relative h-64 md:h-full overflow-hidden bg-choco-800">
+                            <img 
+                                src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" 
+                                alt="Coiffure et beauté"
+                                onerror="this.src='https://placehold.co/800x600/2A1810/D4AF37?text=Coiffure+%26+Beaut%C3%A9'"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-choco-950/70 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-choco-950/80 backdrop-blur-sm text-gold-300 text-xs font-medium border border-gold-400/30">
+                                05 &bull; Soins &amp; Styling
+                            </span>
+                            <span class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-cream-100/95 text-choco-900 text-xs font-semibold">
+                                ⏱ 1h – 2h30
+                            </span>
+                        </div>
+                        <div class="p-7 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center gap-2 text-gold-600 mb-2">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-2.5 3.5-3.5 6.5-3.5 9.5 0 2.5 1.5 4.5 3.5 5.5 2-1 3.5-3 3.5-5.5 0-3-1-6-3.5-9.5z"/><path d="M8.5 12.5C6 10.5 3.5 10 2 10.5c.5 3 2.5 5.5 6.5 6.5"/><path d="M15.5 12.5c2.5-2 5-2.5 6.5-2-.5 3-2.5 5.5-6.5 6.5"/></svg>
+                                    <span class="text-xs font-bold uppercase tracking-wider">Rituel Complet</span>
+                                </div>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-choco-900 mb-3">Coiffure &amp; beauté</h3>
+                                <p class="text-choco-700/80 text-sm leading-relaxed mb-4">
+                                    Soins capillaires nourrissants, silk press, brushing soyeux, pose de perruques lace frontal, coiffures de cérémonie et soins esthétiques complets pour révéler tout votre éclat.
+                                </p>
+                                <ul class="space-y-1.5 text-xs text-choco-800 font-medium mb-6">
+                                    <li class="flex items-center gap-2"><span class="text-gold-500">✓</span> Diagnostic capillaire personnalisé</li>
+                                    <li class="flex items-center gap-2"><span class="text-gold-500">✓</span> Soins hydratants &amp; réparateurs</li>
+                                    <li class="flex items-center gap-2"><span class="text-gold-500">✓</span> Finitions glamour haute tenue</li>
+                                </ul>
+                            </div>
+                            <button onclick="selectServiceAndScroll('Coiffure & beauté')" class="w-full py-3.5 px-5 rounded-xl bg-choco-900 hover:bg-gold-gradient text-gold-300 hover:text-choco-950 font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer">
+                                <span>Réserver ce soin</span>
+                                <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. GALERIE D'INSPIRATION & RÉALISATIONS (FILTRABLE + LIGHTBOX)        -->
+    <!-- ===================================================================== -->
+    <section id="galerie" class="py-20 sm:py-28 bg-choco-900 text-cream-100 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- En-tête Galerie -->
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <span class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase">Portfolio &amp; Inspirations</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold text-white mt-2">
+                    L'Univers <span class="font-script text-5xl sm:text-6xl text-gold-400 font-normal">Magic Fingers</span>
+                </h2>
+                <p class="text-cream-200/80 mt-4 text-sm sm:text-base">
+                    Explorez nos créations à travers les 5 spécialités de la maison. Cliquez sur une image pour l'agrandir.
+                </p>
+            </div>
+
+            <!-- Boutons de filtres par catégorie de l'affiche -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12 reveal" id="gallery-filters">
+                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gold-gradient text-choco-950 transition-all cursor-pointer">
+                    Tout voir
+                </button>
+                <button data-filter="maquillage" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-choco-800 text-cream-200 hover:text-gold-400 border border-gold-400/20 transition-all cursor-pointer">
+                    Maquillage pro
+                </button>
+                <button data-filter="locks" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-choco-800 text-cream-200 hover:text-gold-400 border border-gold-400/20 transition-all cursor-pointer">
+                    Locks &amp; microlocks
+                </button>
+                <button data-filter="tresses" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-choco-800 text-cream-200 hover:text-gold-400 border border-gold-400/20 transition-all cursor-pointer">
+                    Tresses avec mèches
+                </button>
+                <button data-filter="cils" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-choco-800 text-cream-200 hover:text-gold-400 border border-gold-400/20 transition-all cursor-pointer">
+                    Extensions de cils
+                </button>
+                <button data-filter="coiffure" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-choco-800 text-cream-200 hover:text-gold-400 border border-gold-400/20 transition-all cursor-pointer">
+                    Coiffure &amp; beauté
+                </button>
+            </div>
+
+            <!-- Grille d'images de la galerie -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="gallery-grid">
+                
+                <!-- Item 1 : Maquillage -->
+                <div class="gallery-item group relative rounded-2xl overflow-hidden aspect-[4/5] bg-choco-800 border border-gold-400/20 cursor-pointer" data-category="maquillage" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=700&q=80" alt="Maquillage soirée glamour" onerror="this.src='https://placehold.co/600x750/2A1810/D4AF37?text=Maquillage+Pro'" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-choco-950/90 via-choco-950/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Maquillage professionnel</span>
+                        <h4 class="font-serif text-lg font-bold text-white">Éclat Doré &amp; Soft Glam</h4>
+                    </div>
+                </div>
+
+                <!-- Item 2 : Locks -->
+                <div class="gallery-item group relative rounded-2xl overflow-hidden aspect-[4/5] bg-choco-800 border border-gold-400/20 cursor-pointer" data-category="locks" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=80" alt="Création et coiffage de locks" onerror="this.src='https://placehold.co/600x750/2A1810/D4AF37?text=Locks+%26+Microlocks'" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-choco-950/90 via-choco-950/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Locks &amp; microlocks</span>
+                        <h4 class="font-serif text-lg font-bold text-white">Coiffage &amp; Reprise de Racines</h4>
+                    </div>
+                </div>
+
+                <!-- Item 3 : Tresses -->
+                <div class="gallery-item group relative rounded-2xl overflow-hidden aspect-[4/5] bg-choco-800 border border-gold-400/20 cursor-pointer" data-category="tresses" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=700&q=80" alt="Tresses avec mèches Knotless" onerror="this.src='https://placehold.co/600x750/2A1810/D4AF37?text=Tresses+avec+M%C3%A8ches'" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-choco-950/90 via-choco-950/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Tresses avec mèches</span>
+                        <h4 class="font-serif text-lg font-bold text-white">Knotless &amp; Boho Braids</h4>
+                    </div>
+                </div>
+
+                <!-- Item 4 : Extensions de cils -->
+                <div class="gallery-item group relative rounded-2xl overflow-hidden aspect-[4/5] bg-choco-800 border border-gold-400/20 cursor-pointer" data-category="cils" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=700&q=80" alt="Extensions de cils volume" onerror="this.src='https://placehold.co/600x750/2A1810/D4AF37?text=Extensions+de+Cils'" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-choco-950/90 via-choco-950/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Extensions de cils</span>
+                        <h4 class="font-serif text-lg font-bold text-white">Volume Russe &amp; Cil à Cil</h4>
+                    </div>
+                </div>
+
+                <!-- Item 5 : Coiffure & beauté -->
+                <div class="gallery-item group relative rounded-2xl overflow-hidden aspect-[4/5] bg-choco-800 border border-gold-400/20 cursor-pointer" data-category="coiffure" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=80" alt="Coiffure et soins capillaires" onerror="this.src='https://placehold.co/600x750/2A1810/D4AF37?text=Coiffure+%26+Beaut%C3%A9'" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-choco-950/90 via-choco-950/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Coiffure &amp; beauté</span>
+                        <h4 class="font-serif text-lg font-bold text-white">Brushing Soyeux &amp; Soin</h4>
+                    </div>
+                </div>
+
+                <!-- Item 6 : Maquillage Mariée -->
+                <div class="gallery-item group relative rounded-2xl overflow-hidden aspect-[4/5] bg-choco-800 border border-gold-400/20 cursor-pointer" data-category="maquillage" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="Maquillage artistique" onerror="this.src='https://placehold.co/600x750/2A1810/D4AF37?text=Maquillage+Mari%C3%A9e'" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-choco-950/90 via-choco-950/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Maquillage professionnel</span>
+                        <h4 class="font-serif text-lg font-bold text-white">Mise en Beauté Cérémonie</h4>
+                    </div>
+                </div>
+
+                <!-- Item 7 : Tresses -->
+                <div class="gallery-item group relative rounded-2xl overflow-hidden aspect-[4/5] bg-choco-800 border border-gold-400/20 cursor-pointer" data-category="tresses" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1605980776566-0486c3ac7617?auto=format&fit=crop&w=700&q=80" alt="Tresses longues avec mèches" onerror="this.src='https://placehold.co/600x750/2A1810/D4AF37?text=Tresses+Longues'" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-choco-950/90 via-choco-950/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Tresses avec mèches</span>
+                        <h4 class="font-serif text-lg font-bold text-white">Box Braids Haute Précision</h4>
+                    </div>
+                </div>
+
+                <!-- Item 8 : Coiffure & beauté -->
+                <div class="gallery-item group relative rounded-2xl overflow-hidden aspect-[4/5] bg-choco-800 border border-gold-400/20 cursor-pointer" data-category="coiffure" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=700&q=80" alt="Salon coiffure et beauté" onerror="this.src='https://placehold.co/600x750/2A1810/D4AF37?text=Salon+VIP'" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-choco-950/90 via-choco-950/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Coiffure &amp; beauté</span>
+                        <h4 class="font-serif text-lg font-bold text-white">Soin Profond &amp; Détente</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. SECTION PRISE DE RENDEZ-VOUS (FORMULAIRE INTERACTIF COMPLET)        -->
+    <!-- ===================================================================== -->
+    <section id="rendez-vous" class="py-20 sm:py-28 bg-cream-100 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-[2rem] shadow-card-luxury border border-cream-300 overflow-hidden grid lg:grid-cols-12">
+                
+                <!-- Colonne de gauche : Infos & Réseaux directs -->
+                <div class="lg:col-span-5 bg-luxury-pattern text-cream-100 p-8 sm:p-12 flex flex-col justify-between relative">
+                    <div class="space-y-6">
+                        <div class="inline-flex items-center gap-2 text-gold-400 text-xs font-bold uppercase tracking-[0.2em]">
+                            <span>✦</span>
+                            <span>Réservation en ligne</span>
+                        </div>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">
+                            Réservez votre instant <span class="font-script text-4xl sm:text-5xl text-gold-400 font-normal block mt-1">Magic Fingers</span>
+                        </h2>
+                        <p class="text-cream-200/80 text-sm leading-relaxed">
+                            Choisissez la prestation qui vous fait envie ainsi que le créneau idéal. Notre équipe vous confirmera votre rendez-vous dans les plus brefs délais.
+                        </p>
+
+                        <!-- Horaires & Engagement -->
+                        <div class="space-y-4 pt-4 border-t border-gold-400/20 text-sm">
+                            <div class="flex items-start gap-3">
+                                <span class="text-gold-400 text-lg">🕒</span>
+                                <div>
+                                    <p class="font-semibold text-white">Horaires d'ouverture</p>
+                                    <p class="text-cream-200/75 text-xs mt-0.5">Mardi – Samedi : 09h00 – 20h00<br>Dimanche &amp; Lundi : Sur réservation VIP</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-gold-400 text-lg">✨</span>
+                                <div>
+                                    <p class="font-semibold text-white">Confirmation rapide</p>
+                                    <p class="text-cream-200/75 text-xs mt-0.5">Possibilité d'envoyer directement votre demande via WhatsApp en un clic.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Raccourcis Réseaux Sociaux -->
+                    <div class="pt-8 mt-8 border-t border-gold-400/20 space-y-3">
+                        <p class="text-xs uppercase tracking-widest text-gold-300 font-semibold">Contact direct &amp; Réseaux</p>
+                        <div class="grid grid-cols-2 gap-3">
+                            <a href="#" data-whatsapp-link class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-xs sm:text-sm transition-all shadow-md">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                <span>WhatsApp</span>
+                            </a>
+                            <a href="#" data-tiktok-link target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-choco-800 hover:bg-black text-gold-300 border border-gold-400/30 font-semibold text-xs sm:text-sm transition-all">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                                <span>TikTok</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne de droite : Formulaire de Rendez-vous -->
+                <div class="lg:col-span-7 p-8 sm:p-12">
+                    <form id="booking-form" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <!-- Nom complet -->
+                            <div>
+                                <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-choco-800 mb-2">
+                                    Nom complet *
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="client-name" 
+                                    required 
+                                    placeholder="Ex: Aminata Diallo"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-cream-50 border border-cream-300 text-choco-900 placeholder-choco-700/40 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/20 transition-all text-sm"
+                                >
+                            </div>
+
+                            <!-- Téléphone / WhatsApp -->
+                            <div>
+                                <label for="client-phone" class="block text-xs font-bold uppercase tracking-wider text-choco-800 mb-2">
+                                    Téléphone (WhatsApp) *
+                                </label>
+                                <input 
+                                    type="tel" 
+                                    id="client-phone" 
+                                    required 
+                                    placeholder="Ex: +221 77 000 00 00"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-cream-50 border border-cream-300 text-choco-900 placeholder-choco-700/40 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/20 transition-all text-sm"
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Prestation souhaitée (Les 5 services de l'affiche) -->
+                        <div>
+                            <label for="booking-service" class="block text-xs font-bold uppercase tracking-wider text-choco-800 mb-2">
+                                Prestation souhaitée *
+                            </label>
+                            <select 
+                                id="booking-service" 
+                                required
+                                class="w-full px-4 py-3.5 rounded-xl bg-cream-50 border border-cream-300 text-choco-900 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/20 transition-all text-sm font-medium"
+                            >
+                                <option value="" disabled selected>— Choisissez votre prestation —</option>
+                                <option value="Maquillage professionnel">Maquillage professionnel</option>
+                                <option value="Locks & microlocks">Locks &amp; microlocks</option>
+                                <option value="Tresses avec mèches">Tresses avec mèches</option>
+                                <option value="Extensions de cils">Extensions de cils</option>
+                                <option value="Coiffure & beauté">Coiffure &amp; beauté</option>
+                            </select>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <!-- Date souhaitée -->
+                            <div>
+                                <label for="booking-date" class="block text-xs font-bold uppercase tracking-wider text-choco-800 mb-2">
+                                    Date souhaitée *
+                                </label>
+                                <input 
+                                    type="date" 
+                                    id="booking-date" 
+                                    required
+                                    class="w-full px-4 py-3.5 rounded-xl bg-cream-50 border border-cream-300 text-choco-900 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/20 transition-all text-sm"
+                                >
+                            </div>
+
+                            <!-- Créneau horaire -->
+                            <div>
+                                <label for="booking-time" class="block text-xs font-bold uppercase tracking-wider text-choco-800 mb-2">
+                                    Créneau horaire *
+                                </label>
+                                <select 
+                                    id="booking-time" 
+                                    required
+                                    class="w-full px-4 py-3.5 rounded-xl bg-cream-50 border border-cream-300 text-choco-900 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/20 transition-all text-sm"
+                                >
+                                    <option value="Matin (09h00 - 12h00)">Matin (09h00 - 12h00)</option>
+                                    <option value="Midi (12h00 - 14h00)">Midi (12h00 - 14h00)</option>
+                                    <option value="Après-midi (14h00 - 17h00)">Après-midi (14h00 - 17h00)</option>
+                                    <option value="Fin de journée (17h00 - 20h00)">Fin de journée (17h00 - 20h00)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Notes / Préférences -->
+                        <div>
+                            <label for="booking-notes" class="block text-xs font-bold uppercase tracking-wider text-choco-800 mb-2">
+                                Détails ou préférences (Optionnel)
+                            </label>
+                            <textarea 
+                                id="booking-notes" 
+                                rows="3" 
+                                placeholder="Précisez la longueur souhaitée, le style de tresses, le type de maquillage..."
+                                class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-choco-900 placeholder-choco-700/40 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/20 transition-all text-sm"
+                            ></textarea>
+                        </div>
+
+                        <!-- Bouton de soumission -->
+                        <button 
+                            type="submit" 
+                            class="w-full py-4 px-6 rounded-xl bg-gold-gradient text-choco-950 font-bold text-sm sm:text-base tracking-wide shadow-gold-glow hover:scale-[1.01] transition-all cursor-pointer flex items-center justify-center gap-2"
+                        >
+                            <span>Confirmer ma demande de rendez-vous</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                        </button>
+                    </form>
+
+                    <!-- Panneau de confirmation dynamique (affiché après validation) -->
+                    <div id="booking-confirmation" class="hidden space-y-6 py-4">
+                        <div class="p-6 rounded-2xl bg-cream-100 border border-gold-400/50 space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-gold-gradient flex items-center justify-center text-choco-950 font-bold text-xl shrink-0">
+                                    ✓
+                                </div>
+                                <div>
+                                    <h3 class="font-serif text-2xl font-bold text-choco-900">Demande enregistrée !</h3>
+                                    <p class="text-xs text-choco-700">Merci pour votre confiance envers Natoma's Magic Fingers.</p>
+                                </div>
+                            </div>
+
+                            <div id="booking-summary-details" class="bg-white p-4 rounded-xl border border-cream-300 text-sm space-y-1.5 text-choco-800">
+                                <!-- Injecté par JS -->
+                            </div>
+
+                            <p class="text-xs text-choco-700/80">
+                                Pour une validation instantanée avec notre équipe, cliquez ci-dessous afin d'envoyer ce récapitulatif directement sur notre <strong>WhatsApp</strong> :
+                            </p>
+
+                            <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                                <a id="send-whatsapp-booking" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 px-5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm text-center shadow-md transition-all flex items-center justify-center gap-2">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                    <span>Envoyer sur WhatsApp</span>
+                                </a>
+                                <button type="button" onclick="resetBookingForm()" class="py-3.5 px-5 rounded-xl bg-choco-800 text-cream-100 hover:text-gold-300 font-semibold text-sm transition-colors cursor-pointer">
+                                    Modifier
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. SECTION RÉSEAUX SOCIAUX & PIED DE PAGE (FOOTER)                    -->
+    <!-- ===================================================================== -->
+    <footer class="bg-choco-950 text-cream-200 border-t border-gold-400/20 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Bannière Réseaux Sociaux (TikTok & WhatsApp mis en avant) -->
+            <div class="rounded-3xl bg-choco-900/90 border border-gold-400/25 p-8 sm:p-10 mb-14 flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="text-center lg:text-left space-y-2 max-w-xl">
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-400">Restons connectés</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">
+                        Suivez nos transformations sur TikTok &amp; discutez sur WhatsApp
+                    </h3>
+                    <p class="text-sm text-cream-200/75">
+                        Découvrez nos vidéos avant/après, tutoriels locks, tresses et coulisses du salon au quotidien.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+                    <a href="#" data-whatsapp-link class="w-full sm:w-auto px-7 py-4 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm shadow-lg transition-all flex items-center justify-center gap-2.5">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        <span>Écrire sur WhatsApp</span>
+                    </a>
+
+                    <a href="#" data-tiktok-link target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-4 rounded-full bg-gold-gradient text-choco-950 font-bold text-sm shadow-gold-glow transition-all flex items-center justify-center gap-2.5">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                        <span>Voir notre TikTok</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Colonnes du Footer -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-gold-400/15">
+                <!-- Colonne Marque -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-choco-800 border border-gold-400/40 flex items-center justify-center text-gold-400">
+                            <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none">
+                                <path d="M22 16L25 10L30 14L34 8L38 14L43 10L45 16H22Z" fill="currentColor"/>
+                                <path d="M24 20C20 22 18 26 19 30C20 33 23 34 24 37C24 40 22 43 24 46C27 49 34 48 39 45C44 42 47 36 46 29C45 23 39 18 32 18C28 18 26 19 24 20Z" stroke="currentColor" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-script text-3xl text-gold-gradient leading-none">Natoma's</p>
+                            <p class="text-[10px] tracking-[0.25em] uppercase text-cream-200">Magic Fingers</p>
+                        </div>
+                    </div>
+                    <p class="font-serif italic text-gold-300 text-lg">Beauty &bull; Hair &bull; Artistry</p>
+                    <p class="text-xs text-cream-200/70 leading-relaxed">
+                        L'excellence de la mise en beauté et de la coiffure artistique. Votre élégance est notre signature.
+                    </p>
+                </div>
+
+                <!-- Colonne Prestations -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-white mb-4">Nos Prestations</h4>
+                    <ul class="space-y-2 text-sm text-cream-200/75">
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">✿ Maquillage professionnel</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">✿ Locks &amp; microlocks</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">✿ Tresses avec mèches</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">✿ Extensions de cils</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">✿ Coiffure &amp; beauté</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne Liens rapides -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-white mb-4">Navigation</h4>
+                    <ul class="space-y-2 text-sm text-cream-200/75">
+                        <li><a href="#accueil" class="hover:text-gold-400 transition-colors">Accueil</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">Tarifs &amp; Services</a></li>
+                        <li><a href="#galerie" class="hover:text-gold-400 transition-colors">Galerie Photos</a></li>
+                        <li><a href="#rendez-vous" class="hover:text-gold-400 transition-colors">Prendre Rendez-vous</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-cream-200/50 gap-4">
+                <p>&copy; <span id="current-year"></span> Natoma's Magic Fingers. Tous droits réservés.</p>
+                <p>Beauty &bull; Hair &bull; Artistry</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- BOUTON FLOTTANT WHATSAPP PERMANENT                                    -->
+    <!-- ===================================================================== -->
+    <a href="#" data-whatsapp-link aria-label="Discuter sur WhatsApp" class="fixed bottom-6 right-6 z-40 group flex items-center gap-3 bg-[#25D366] hover:bg-[#20bd5a] text-white p-4 rounded-full shadow-2xl hover:scale-105 transition-all duration-300">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span class="hidden md:inline text-sm font-bold pr-1">Discuter sur WhatsApp</span>
+    </a>
+
+    <!-- ===================================================================== -->
+    <!-- MODALE LIGHTBOX POUR LA GALERIE                                       -->
+    <!-- ===================================================================== -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-choco-950/95 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox(event)">
+        <div class="relative max-w-2xl w-full bg-choco-900 rounded-3xl overflow-hidden border border-gold-400/30 shadow-2xl" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" aria-label="Fermer" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-choco-950/80 text-gold-300 hover:text-white flex items-center justify-center border border-gold-400/30 cursor-pointer">
+                ✕
+            </button>
+            <img id="lightbox-img" src="" alt="Aperçu réalisation" class="w-full max-h-[75vh] object-cover">
+            <div class="p-6 flex items-center justify-between">
+                <div>
+                    <span id="lightbox-cat" class="text-xs uppercase tracking-widest text-gold-400 font-semibold"></span>
+                    <h4 id="lightbox-title" class="font-serif text-xl font-bold text-white mt-0.5"></h4>
+                </div>
+                <button id="lightbox-book-btn" class="px-5 py-2.5 rounded-full bg-gold-gradient text-choco-950 font-bold text-xs sm:text-sm cursor-pointer">
+                    Réserver ce style
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- SCRIPTS INTERACTIFS                                                   -->
+    <!-- ===================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Année dynamique dans le footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 2. Initialisation des liens WhatsApp & TikTok depuis SALON_CONFIG
+            const defaultWaUrl = `https://wa.me/${SALON_CONFIG.whatsappNumber}?text=${encodeURIComponent(SALON_CONFIG.whatsappDefaultMessage)}`;
+            document.querySelectorAll('[data-whatsapp-link]').forEach(el => {
+                el.setAttribute('href', defaultWaUrl);
+                el.setAttribute('target', '_blank');
+                el.setAttribute('rel', 'noopener noreferrer');
+            });
+
+            document.querySelectorAll('[data-tiktok-link]').forEach(el => {
+                el.setAttribute('href', SALON_CONFIG.tiktokUrl);
+            });
+
+            // 3. Date minimale du formulaire = aujourd'hui
+            const dateInput = document.getElementById('booking-date');
+            if (dateInput) {
+                const today = new Date().toISOString().split('T')[0];
+                dateInput.setAttribute('min', today);
+                dateInput.value = today;
+            }
+
+            // 4. Menu mobile toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
+
+            // 5. Filtrage de la galerie
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Style actif
+                    filterButtons.forEach(b => {
+                        b.classList.remove('bg-gold-gradient', 'text-choco-950');
+                        b.classList.add('bg-choco-800', 'text-cream-200');
+                    });
+                    btn.classList.remove('bg-choco-800', 'text-cream-200');
+                    btn.classList.add('bg-gold-gradient', 'text-choco-950');
+
+                    const filter = btn.getAttribute('data-filter');
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.classList.remove('hidden');
+                        } else {
+                            item.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            // 6. Gestion de la soumission du formulaire de rendez-vous
+            const bookingForm = document.getElementById('booking-form');
+            const confirmationBox = document.getElementById('booking-confirmation');
+            const summaryDetails = document.getElementById('booking-summary-details');
+            const sendWaBtn = document.getElementById('send-whatsapp-booking');
+
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('client-name').value.trim();
+                const phone = document.getElementById('client-phone').value.trim();
+                const service = document.getElementById('booking-service').value;
+                const rawDate = document.getElementById('booking-date').value;
+                const time = document.getElementById('booking-time').value;
+                const notes = document.getElementById('booking-notes').value.trim();
+
+                // Formatage lisible de la date
+                const formattedDate = new Date(rawDate + 'T00:00:00').toLocaleDateString('fr-FR', {
+                    weekday: 'long',
+                    day: 'numeric',
+                    month: 'long',
+                    year: 'numeric'
+                });
+
+                // Affichage du récapitulatif dans la page
+                summaryDetails.innerHTML = `
+                    <p><strong class="text-choco-950">Cliente :</strong> ${escapeHtml(name)}</p>
+                    <p><strong class="text-choco-950">Téléphone :</strong> ${escapeHtml(phone)}</p>
+                    <p><strong class="text-choco-950">Prestation :</strong> <span class="text-gold-600 font-semibold">${escapeHtml(service)}</span></p>
+                    <p><strong class="text-choco-950">Date &amp; Créneau :</strong> ${formattedDate} — ${escapeHtml(time)}</p>
+                    ${notes ? `<p><strong class="text-choco-950">Notes :</strong> ${escapeHtml(notes)}</p>` : ''}
+                `;
+
+                // Génération du message WhatsApp pré-rempli
+                const waMessage = 
+`Bonjour *Natoma's Magic Fingers* ✨,
+Je souhaite confirmer mon rendez-vous :
+
+👤 *Nom :* ${name}
+📞 *Téléphone :* ${phone}
+💄 *Prestation :* ${service}
+📅 *Date :* ${formattedDate}
+🕒 *Créneau :* ${time}${notes ? `\n📝 *Précisions :* ${notes}` : ''}
+
+Merci et à très bientôt !`;
+
+                sendWaBtn.href = `https://wa.me/${SALON_CONFIG.whatsappNumber}?text=${encodeURIComponent(waMessage)}`;
+
+                // Basculer vers l'écran de confirmation
+                bookingForm.classList.add('hidden');
+                confirmationBox.classList.remove('hidden');
+            });
+
+            // 7. Animation d'apparition au défilement (IntersectionObserver)
+            const revealElements = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            revealElements.forEach(el => observer.observe(el));
+        });
+
+        // Pré-sélectionner un service depuis les cartes et défiler vers le formulaire
+        function selectServiceAndScroll(serviceName) {
+            const selectEl = document.getElementById('booking-service');
+            const formEl = document.getElementById('booking-form');
+            const confirmEl = document.getElementById('booking-confirmation');
+
+            // Réafficher le formulaire s'il était en mode confirmation
+            confirmEl.classList.add('hidden');
+            formEl.classList.remove('hidden');
+
+            selectEl.value = serviceName;
+            document.getElementById('rendez-vous').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+                document.getElementById('client-name').focus();
+            }, 600);
+        }
+
+        // Réinitialiser le formulaire après confirmation
+        function resetBookingForm() {
+            document.getElementById('booking-confirmation').classList.add('hidden');
+            document.getElementById('booking-form').classList.remove('hidden');
+        }
+
+        // Gestion de la Lightbox Galerie
+        function openLightbox(card) {
+            const img = card.querySelector('img').src;
+            const cat = card.querySelector('span').textContent;
+            const title = card.querySelector('h4').textContent;
+
+            document.getElementById('lightbox-img').src = img;
+            document.getElementById('lightbox-cat').textContent = cat;
+            document.getElementById('lightbox-title').textContent = title;
+
+            const bookBtn = document.getElementById('lightbox-book-btn');
+            bookBtn.onclick = () => {
+                closeLightbox();
+                selectServiceAndScroll(cat);
+            };
+
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        // Sécurité XSS pour l'affichage du récapitulatif
+        function escapeHtml(str) {
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+    </script>
+</body>
+</html>
